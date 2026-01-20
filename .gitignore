@@ -1,0 +1,82 @@
+# ===============================
+# Python (Server)
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+.env
+.venv
+env/
+venv/
+*.log
+.idea/
+
+# ===============================
+# Android App
+# ===============================
+# Gradle
+.gradle/
+/build/
+android-app/build/
+android-app/app/build/
+*/build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+*.iml
+.idea/
+.idea/caches
+.idea/libraries
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/shelf
+.idea/navEditor.xml
+.idea/misc.xml
+.idea/vcs.xml
+*.hprof
+.externalNativeBuild
+.cxx
+
+# Keystore files
+*.jks
+*.keystore
+
+# APKs
+*.apk
+*.ap_
+
+# NDK
+obj/
+
+# Mac
+.DS_Store
+
+# ===============================
+# IDE & System Files
+# ===============================
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Uploads folder (if contains user data)
+# ===============================
+server/uploads/*
+!server/uploads/.gitkeep

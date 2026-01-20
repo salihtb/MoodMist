@@ -1,0 +1,24 @@
+{
+  "deviceOn" : true,
+  "emotions" : [ {
+    "name" : "Neutral",
+    "sprayPeriod" : 1,
+    "sprayDuration" : 1,
+    "isActive" : false
+  }, {
+    "name" : "Happy",
+    "sprayPeriod" : 10,
+    "sprayDuration" : 5,
+    "isActive" : true
+  }, {
+    "name" : "Surprise",
+    "sprayPeriod" : 5,
+    "sprayDuration" : 2,
+    "isActive" : true
+  }, {
+    "name" : "Sad",
+    "sprayPeriod" : 20,
+    "sprayDuration" : 10,
+    "isActive" : true
+  } ]
+}
